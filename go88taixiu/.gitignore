@@ -1,0 +1,24 @@
+# macOS / Windows junk
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs / temp
+*.log
+*.tmp
+.cache/
+
+# Node / build artifacts
+node_modules/
+.wrangler/
+
+# Env / secrets
+.env
+.env.*
