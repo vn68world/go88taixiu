@@ -24,3 +24,9 @@ node_modules/
 .env.*
 
 dist/
+
+# Word source documents
+*.[dD][oO][cC]
+*.[dD][oO][cC][xX]
+article/
+articles/

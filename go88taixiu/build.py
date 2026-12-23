@@ -4,7 +4,7 @@ import shutil
 
 ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
-PAGES = ("tai-xiu-online", "nha-cai-tai-xiu", "kinh-nghiem-tai-xiu", "go88-tai-xiu")
+PAGES = ("tai-xiu-online", "nha-cai-tai-xiu", "kinh-nghiem-tai-xiu", "go88-tai-xiu", "blog", "luat-tai-xiu")
 
 
 def copy_file(source, target):
@@ -13,6 +13,8 @@ def copy_file(source, target):
 
 
 def main():
+    from blog_listing import render_blog
+    render_blog()
     for name in ("index.html", "404.html", "_headers", "robots.txt", "sitemap.xml",
                  "google2bbc40a100cc3fa2.html"):
         copy_file(ROOT / name, DIST / name)
